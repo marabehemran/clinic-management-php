@@ -4,6 +4,16 @@
 
 A full-stack clinic website with separate dashboards for administrators, doctors and patients.
 
+## Screenshots
+
+| Admin dashboard | Patient dashboard |
+| --- | --- |
+| ![Admin dashboard](screenshots/admin.jpg) | ![Patient dashboard](screenshots/patient.jpg) |
+
+| Doctor dashboard | Login |
+| --- | --- |
+| ![Doctor dashboard](screenshots/doctor.jpg) | ![Login](screenshots/login.jpg) |
+
 ## Features
 
 - **Patients:** register, edit their profile, book appointments by speciality and doctor
